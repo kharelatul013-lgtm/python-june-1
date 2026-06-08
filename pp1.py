@@ -29,6 +29,38 @@
 #print(is_holiday or is_weekend)
 #logged_in = False
 #print(not logged_in)
-x = 15
-if x > 10:
-    print(x > 10)
+#x = 15
+#if x > 10:
+#    print(x > 10)
+#age = 18
+#if age >= 18:
+  #  print("You can vote")
+#else:
+   # print("you cannot vote")
+#marks = 100
+#if marks >= 90:
+ #   print("A")
+#elif marks >= 80:
+#    print("B")
+#elif marks >= 70:
+#    print("C")
+#else:
+#    print("C")
+#age = 25
+#country = "nepal"
+#if age >18:
+#    if country == "nepal":
+#        print("Eligible for liscense")
+#a = 5
+#b = 3
+#if a>0 and b>0:
+#    print("Both are positive")
+
+#a = 9
+#b > -1
+#if a>0 and b>0:
+#    print("Ay least one is positive")
+
+#is_raining = False
+#if not is_raining:
+#    print("Yoy can go outside")
