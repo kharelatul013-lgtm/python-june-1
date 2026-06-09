@@ -1,2 +1,11 @@
+repo
+.gitignore
+
+remote url
+public
+private
+ssh
+
+
 git branch rest_branch  # 
 git checkout test_branch
